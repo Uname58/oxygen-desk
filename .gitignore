@@ -1,0 +1,11 @@
+/build/
+/source/build/
+*.exe
+*.test
+*.zip
+*.log
+.env
+.env.*
+Oxygen*backup*.json
+.DS_Store
+Thumbs.db
